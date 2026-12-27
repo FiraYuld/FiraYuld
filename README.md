@@ -9,6 +9,14 @@ I build web apps and Telegram bots with TypeScript and Python, and run them in p
 
 ## Projects
 
+### [voiceover-cleanup](https://github.com/FiraYuld/voiceover-cleanup) — Local Voice-Over Cleanup
+Open-source command-line tool with a skill for Claude Code and Codex. Removes steady
+noise, shortens long pauses, softens breaths between phrases and sets the loudness.
+- Runs on the CPU with no uploads; a 10-minute recording takes about 25 seconds on my laptop
+- Never changes the original file and lists every edit in a report
+
+`Python` `SciPy` `ONNX Runtime` `FFmpeg`
+
 ### [HSR Draft](https://hsrdraftsite.vercel.app) — Tournament Draft Platform
 Runs competitive pick/ban matches and whole tournaments for a gaming community:
 single and double elimination brackets, scoring rules organizers can edit,
@@ -32,7 +40,7 @@ by the team, and support chats built on Telegram forum topics.
 
 `Python 3.12` `aiogram 3` `FastAPI` `Upstash Redis` `Vercel`
 
-<sub>Source code for these projects is private.</sub>
+<sub>Source code for HSR Draft, Avanturin and Postupalkin is private.</sub>
 
 ---
 
@@ -44,7 +52,7 @@ by the team, and support chats built on Telegram forum topics.
 
 **Data** — Upstash Redis · Turso · Drizzle ORM
 
-**Testing** — Playwright · Vitest · node:test · fast-check
+**Testing** — Playwright · Vitest · node:test · fast-check · pytest
 
 **Deployment** — Vercel · Docker · GitHub Actions
 
