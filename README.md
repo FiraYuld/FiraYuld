@@ -36,13 +36,6 @@ by the team, and support chats built on Telegram forum topics.
 
 ---
 
-## Open Source
-
-- **[upstash/workflow-js #230](https://github.com/upstash/workflow-js/pull/230)** *(in review)* —
-  stop sending a default `content-type` header on `context.call` requests that have no body
-
----
-
 ## Tech Stack
 
 **Frontend** — Next.js · React · TypeScript · Tailwind CSS
