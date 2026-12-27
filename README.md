@@ -47,15 +47,11 @@ by the team, and support chats built on Telegram forum topics.
 
 ## Tech Stack
 
-**Frontend** — Next.js · React · TypeScript · Tailwind CSS
+**Web** — TypeScript · React · Next.js · Tailwind CSS · Node.js
 
-**Backend** — Node.js · Python · FastAPI · grammY · aiogram
+**Python & bots** — FastAPI · aiogram · grammY
 
-**Data** — Upstash Redis · Turso · Drizzle ORM
-
-**Testing** — Playwright · Vitest · node:test · fast-check · pytest
-
-**Deployment** — Vercel · Docker · GitHub Actions
+**Data & delivery** — Redis · Turso · Drizzle ORM · Playwright · Docker · GitHub Actions · Vercel
 
 **AI Workflow** — Claude Code · Codex · Antigravity
 
