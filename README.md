@@ -21,13 +21,14 @@ noise, shortens long pauses, softens breaths between phrases and sets the loudne
 Runs competitive pick/ban matches and whole tournaments for a gaming community:
 single and double elimination brackets, scoring rules organizers can edit,
 separate links for teams and spectators.
+- 2 tournaments completed: 36 duos, about 60 different players; 30+ registered accounts
 - Lua compare-and-swap writes in Redis: a stale edit gets a conflict instead of overwriting newer data
 - Discord OAuth sign-in and role-based admin access
 - 140+ test files, from unit and property-based to Playwright E2E, run in CI
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind CSS v4` `Upstash Redis` `Playwright`
 
-### Avanturin — Telegram Moderation Bot
+### Aventurine — Telegram Moderation Bot
 Protects a channel's discussion group from reaction spam and sleeper accounts.
 Scores suspicious activity, bans repeat offenders automatically and leaves
 the unclear cases to moderators as Ban / Keep cards.
@@ -40,7 +41,7 @@ by the team, and support chats built on Telegram forum topics.
 
 `Python 3.12` `aiogram 3` `FastAPI` `Upstash Redis` `Vercel`
 
-<sub>Source code for HSR Draft, Avanturin and Postupalkin is private.</sub>
+<sub>Source code for HSR Draft, Aventurine and Postupalkin is private.</sub>
 
 ---
 
@@ -56,7 +57,7 @@ by the team, and support chats built on Telegram forum topics.
 
 **Deployment** — Vercel · Docker · GitHub Actions
 
-**AI Workflow** — Claude Code · Codex
+**AI Workflow** — Claude Code · Codex · Antigravity
 
 ---
 
