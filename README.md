@@ -1,10 +1,7 @@
 # Firuz Yuldashev
 
-Full-stack developer. I build products end-to-end — from API integrations
-and bots to deployment. AI-first workflow daily (Claude Code, Codex).
-
+Full-stack developer. 
 Studying Software Engineering @ Sichuan University, Chengdu.
-Open to remote contracts and freelance.
 
 ---
 
