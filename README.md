@@ -21,7 +21,7 @@ noise, shortens long pauses, softens breaths between phrases and sets the loudne
 Runs competitive pick/ban matches and whole tournaments for a gaming community:
 single and double elimination brackets, scoring rules organizers can edit,
 separate links for teams and spectators.
-- 2 tournaments completed: 36 duos, about 60 different players; 30+ registered accounts
+- [2 tournaments completed](https://hsrdraftsite.vercel.app/tournaments): 36 duos, about 60 different players; 30+ registered accounts
 - Lua compare-and-swap writes in Redis: a stale edit gets a conflict instead of overwriting newer data
 - Discord OAuth sign-in and role-based admin access
 - 140+ test files, from unit and property-based to Playwright E2E, run in CI
